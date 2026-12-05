@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "ORRIS",
+      "hasCanvas": false,
+      "bodyTextLen": 752,
+      "bodyTextHash": "866dc826f76bcb3e765ab154c09ce53b6699fbc6529d2603ea81fed157696d8f",
+      "bodyTextPrefix": "ORRIS АТЕЛЬЕ СВЕТА 0 ORRIS СТУДИЯ No. 04 Перетащите, чтобы повер",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "ORRIS",
+      "hasCanvas": false,
+      "bodyTextLen": 760,
+      "bodyTextHash": "a545ade086fa55342cc7117564d83bdcb7bb03ff0a0f15ae569159657bb4f398",
+      "bodyTextPrefix": "ORRIS АТЕЛЬЕ СВЕТА 0 ORRIS СТУДИЯ No. 04 ДУГА 12 400 kr Тяните, ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
